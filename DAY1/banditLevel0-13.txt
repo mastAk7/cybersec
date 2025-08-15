@@ -1,0 +1,55 @@
+ssh -p 2220 bandit5@bandit.labs.overthewire.org
+
+ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If: level1 pass -> cat readme.txt
+263JGJPfgU6LtdEvgfWU1XP5yac29mFx: level2 pass -> cat ./- (For reading dashed file)
+MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx: level3 pass -> cat ./space\ for (For space we use '\ ')
+2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ: level4 pass -> ls -a (for hidden files)
+4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw: level5 pass
+HWasnPhtq9AVKe0dmk45nxy20cvUa6EG: level6 pass :
+[
+	find . (find in directory)
+	-type f (type must be a file)
+	-size 123c (c means bytes)
+	! executable (self explanatory)
+]
+
+morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj: level 7 -> 2>/dev/null → hide permission denied errors
+
+dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc: level 8 -> grep : grep word filename, what it does is finds the word in the file and prints the line containing the word
+
+4CKMh1JI91bUIZZPXDqGanal4xvAg0JM: level 9 -> sort filename would be the sorting the file in ascii order and hence all similar strings 
+uniq would be printing all terms without duplicates and uniq -u would be printing only the unique
+
+FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey: level 10 -> grep -a = filename : since the data was in binary, -a still forced it to read it and hence got the answer
+
+dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr: level 11 -> base64 -d filename : decodes the data
+
+7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4: level 12 :
+
+```cpp
+// Online C++ compiler to run C++ program online
+#include <iostream>
+using namespace std;
+
+int main() {
+    string s = "Gur cnffjbeq vf 7k16JArUVv5LxVuJfsSVdbbtaHGlw9D4";
+    for(int i=0; i<s.size(); i++){
+        if(s[i]<='Z' && s[i]>='A'){
+            s[i] = 'A' + ((s[i] - 'A')+13)%26;
+        } else if(s[i]<='z' && s[i]>='a'){
+            s[i] = 'a' + ((s[i] - 'a')+13)%26;
+        }
+    }
+    cout<<s;
+}
+```
+FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn: level 13 :
+step1 -> mktemp -d makes a temp folder mostly inside the tmp folder and provides the routes /tmp/tem.sdfr
+step2 -> cp filename destination : copies the file 
+step3 -> xxd -r data.txt decode.bin used to decode hex into binary
+step4 -> file decode.bin and saw what kind of compression
+gzip  -> mv decoded.bin decoded.gz && gunzip decoded.gz : would provide a 'decode' file and hence we would be check the type
+bzip2 -> mv decoded decoded.bz2 and then bzip2 -d decoded.bz2  : again same as above
+tar   -> tar -xf decoded : would be zipping out basically the xyz inside it and hence we would be checking out using ls
+and just repeated these steps
+
