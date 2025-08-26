@@ -16,3 +16,7 @@
 - Loved OSINT, web and crypto.
 - Got irritated by rev, pwn. 
 - Learned a lot.
+
+
+## NOTE 1
+- Got 8th rank out of 400 students and Hence got selected in that society (first achievment in cybersec)
