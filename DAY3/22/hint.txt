@@ -1,0 +1,6 @@
+redirloop
+300 PTSweb
+author: benzo
+I don't know where this site takes me because I always land at the same place where I begin, but I think it could give me something.
+
+http://chall.ctf.ehax.in:6969/

@@ -1,0 +1,6 @@
+Resume
+300 PTSforensics
+author: tanish
+A suspicious resume has landed on your desk. The flag is in two parts — one hiding in the file’s raw data, the other blended into the page so well it’s almost invisible. Can you piece it together?
+
+https://drive.google.com/file/d/1ikJZe8BDnZcIznSgr5DZZ6PWXhOY1vvI/view?usp=sharing

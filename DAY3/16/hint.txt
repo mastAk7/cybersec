@@ -1,0 +1,6 @@
+ehax smart fridge
+300 PTSweb
+author: the_moon_guy
+are you a more worthy user than the ehax smart fridge to access this?
+
+http://chall.ctf.ehax.in:4269

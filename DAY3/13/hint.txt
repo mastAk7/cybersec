@@ -1,0 +1,6 @@
+globescrape
+100 PTSweb
+author: AlmightyDaddy
+You stand at the edge of a digital void.A single page—plain, polite, predictable. Or so it seems.But hidden beneath the structure... whispers.Fragments buried in styles, scripts, silence.Even the gatekeeper's orders reveal more than they hide.
+
+http://chall.ctf.ehax.in:2345

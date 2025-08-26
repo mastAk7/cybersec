@@ -1,0 +1,6 @@
+access_denied
+300 PTSweb
+author: pandey
+Only the mighty ctfplayer has access to the secret stash — but what if you had a little... injection boost?
+
+http://chall.ctf.ehax.in:1234/login.html

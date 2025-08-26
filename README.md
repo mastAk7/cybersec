@@ -9,3 +9,10 @@
 
 ## DAY 2
 - Completed more levels in bandit only. 
+
+## DAY 3
+- There is a society in DTU called EHAX (for ethical hacking & cybersecurity basically) and it was organising a CTF competition more.
+- The next two days went to it only and damn i loved it.
+- Loved OSINT, web and crypto.
+- Got irritated by rev, pwn. 
+- Learned a lot.

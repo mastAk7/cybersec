@@ -1,0 +1,67 @@
+Total : 6600 PTS
+
+pizzeria
+crypto 8/16/2025, 12:25 PM
+150PTS
+RSA
+crypto 8/16/2025, 12:29 PM
+300PTS
+DMRSuiii
+osint 8/16/2025, 12:44 PM
+300PTS
+rich girlfriend
+osint 8/16/2025, 12:51 PM
+300PTS
+love_unlimited
+osint 8/16/2025, 01:19 PM
+300PTS
+Resume
+forensics 8/16/2025, 01:27 PM
+300PTS
+access_denied
+web8/16/2025, 02:01 PM
+300PTS
+Mirage
+web8/16/2025, 02:09 PM
+300PTS
+Welcome
+misc8/16/2025, 02:47 PM
+100PTS
+meme me
+forensics8/16/2025, 03:11 PM
+300PTS
+rizz waves
+forensics8/16/2025, 03:16 PM
+300PTS
+Revv Me
+rev8/16/2025, 03:28 PM
+300PTS
+globescrape
+web8/16/2025, 04:25 PM
+100PTS
+not a sweet dream
+osint8/16/2025, 05:15 PM
+500PTS
+Office
+crypto8/16/2025, 09:39 PM
+500PTS
+ehax smart fridge
+web8/16/2025, 09:52 PM
+300PTS
+fruitclicker
+rev8/16/2025, 10:19 PM
+500PTS
+snowy
+forensics8/16/2025, 10:28 PM
+500PTS
+Open Me
+misc8/16/2025, 11:00 PM
+150PTS
+variable
+pwn8/17/2025, 12:14 AM
+300PTS
+Diglett
+misc8/17/2025, 12:51 AM
+200PTS
+redirloop
+web8/17/2025, 01:21 AM

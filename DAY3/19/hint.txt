@@ -1,0 +1,6 @@
+Open Me
+150 PTSmisc
+author: tanish_fr
+A simple ZIP file… or so it seems. Inside lies the flag, locked away behind a password. Your mission: crack it open by any means necessary. Use rockyou.txt wordlist.
+
+https://drive.google.com/file/d/1Fpa1F4ncd-LW2JDDFPcUx1pIkQdBR0eF/view?usp=sharing

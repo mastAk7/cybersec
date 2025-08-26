@@ -1,0 +1,6 @@
+Mirage
+300 PTSweb
+author: err_r
+Not everything is served on the surface, some clues are tucked away where the browser quietly keeps its stash. Look beyond the visible, where small tokens hold big meaning. After all, the sweetest layers of deception are often wrapped in the smallest crumbs.
+
+http://chall.ctf.ehax.in:3456

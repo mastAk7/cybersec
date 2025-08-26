@@ -1,0 +1,6 @@
+Revv Me
+300 PTSrev
+author: frankhissss
+Just some code playing with numbers. If you get the math right, maybe something interesting will show up. `nc chall.ctf.ehax.in 3925`
+
+https://drive.google.com/file/d/1QPqA1C1n1zvacQGkaH9x9D2ax6_W0W5h/view?usp=sharing

@@ -1,0 +1,6 @@
+variable
+300 PTSpwn
+author: the_moon_guy
+Connect to the Remote Binary: nc chall.ctf.ehax.in 2925
+
+https://drive.google.com/file/d/1c3r52E_0i_7ioaYRno3kZW8vEPduPEhH/view?usp=sharing
